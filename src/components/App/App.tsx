@@ -83,17 +83,13 @@ export default function App() {
       {!!data?.notes?.length && (
         <NoteList
           notes={data.notes}
-          onDelete={onDelete}
-          deletingId={(deleteMut.variables as string) || undefined}
         />
       )}
 
       {isOpen && (
         <Modal onClose={() => setIsOpen(false)}>
           <NoteForm
-            pending={createMut.isPending}
             onCancel={() => setIsOpen(false)}
-            onSubmit={onSubmitNote}
           />
         </Modal>
       )}

@@ -1,11 +1,11 @@
 import css from "./SearchBox.module.css";
 
-interface Props {
+interface SearchBoxProps {
   value: string;
   onChange: (v: string) => void;
 }
 
-export function SearchBox({ value, onChange }: Props) {
+export function SearchBox({ value, onChange }: SearchBoxProps) {
   return (
     <input
       className={css.input}
