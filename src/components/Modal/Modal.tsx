@@ -7,7 +7,7 @@ interface Props {
   onClose: () => void;
 }
 
-export function Modal({ children, onClose }: Props) {
+export default function Modal({ children, onClose }: Props) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();

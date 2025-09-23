@@ -7,7 +7,7 @@ interface PaginationProps {
   onPageChange: (idx: number) => void;
 }
 
-export function Pagination({ pageCount, forcePage, onPageChange }: PaginationProps) {
+export default function Pagination({ pageCount, forcePage, onPageChange }: PaginationProps) {
   return (
     <ReactPaginate
       className={css.pagination}

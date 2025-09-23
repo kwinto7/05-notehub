@@ -5,7 +5,7 @@ interface SearchBoxProps {
   onChange: (v: string) => void;
 }
 
-export function SearchBox({ value, onChange }: SearchBoxProps) {
+export default function SearchBox({ value, onChange }: SearchBoxProps) {
   return (
     <input
       className={css.input}
